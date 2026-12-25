@@ -24,13 +24,13 @@ def run():
 
     for p in permutations("123456789"):
         # Check form: a * bcde = fghi (1 digit × 4 digits = 4 digits)
-        (a, b, c) = pandigital_product_values(p, 1, 4)
+        a, b, c = pandigital_product_values(p, 1, 4)
         if c not in seen and c == a * b:
             products.add(c)
             seen.add(c)
 
         # Check form: ab * cde = fghi (2 digits × 3 digits = 4 digits)
-        (a, b, c) = pandigital_product_values(p, 2, 3)
+        a, b, c = pandigital_product_values(p, 2, 3)
         if c not in seen and c == a * b:
             products.add(c)
             seen.add(c)

@@ -34,7 +34,7 @@ def run(limit=1_000):
             candidates[c] = (a, b)
 
     best = max(candidates.keys())
-    (a, b) = candidates[best]
+    a, b = candidates[best]
     return a * b
 
 
