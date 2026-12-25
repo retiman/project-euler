@@ -35,7 +35,7 @@ def create_grid() -> list[list[int]]:
 
 
 def product(m: list[list[int]], i: int, j: int, direction: str) -> int:
-    (di, dj) = DIRECTIONS[direction]
+    di, dj = DIRECTIONS[direction]
     p = 1
 
     # Safely compute the product of the four elements in the matrix starting at position (i, j) and moving in the

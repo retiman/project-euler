@@ -21,19 +21,19 @@ def create_spiral(n: int) -> np.ndarray:
 
     mid = n // 2
     heading = "U"
-    (i, j) = (mid, mid)
+    i, j = (mid, mid)
 
     for x in range(1, n * n + 1):
         # NumPy is row-major order; that is spiral[i][j] == spiral[j, i].
         spiral[j, i] = x
         next_heading = turn(heading)
-        (ni, nj) = next((i, j), next_heading)
+        ni, nj = next((i, j), next_heading)
 
         if 0 <= ni < n and 0 <= nj < n and spiral[nj, ni] == 0:
             heading = next_heading
-            (i, j) = (ni, nj)
+            i, j = (ni, nj)
         else:
-            (i, j) = next((i, j), heading)
+            i, j = next((i, j), heading)
 
     return spiral
 
